@@ -90,6 +90,10 @@ nav.links a:hover, nav.links a[aria-current="page"] { color: var(--brass); }
 
 /* ---------- Hero ---------- */
 .hero { padding: 6rem 0 0; }
+.hero.wrap { padding: 6rem 1.5rem 0; }
+
+.hero-split { display: grid; grid-template-columns: 1fr 300px; gap: 3.5rem; align-items: center; }
+.portrait { display: block; width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 2px; }
 
 .eyebrow {
   font-family: var(--utility);
@@ -177,6 +181,9 @@ p + p { margin-top: 1.2rem; }
 .prose { max-width: 42rem; color: var(--ivory); }
 .prose p { color: #cfc9bb; }
 .prose p strong { color: var(--ivory); }
+.wrap.prose { max-width: var(--max); }
+.wrap.prose > * { max-width: 42rem; }
+.prose p.section-label { color: var(--brass); }
 
 /* ---------- Pillars ---------- */
 .pillars {
@@ -305,7 +312,9 @@ footer .inner { display: flex; flex-direction: column; gap: 1.2rem; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 780px) {
-  .hero { padding-top: 4rem; }
+  .hero.wrap { padding-top: 4rem; }
+  .hero-split { grid-template-columns: 1fr; gap: 2.5rem; }
+  .portrait { max-width: 240px; }
   section { padding: 3.5rem 0; }
   .pillars { grid-template-columns: 1fr; gap: 1.5rem; }
   .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; }
